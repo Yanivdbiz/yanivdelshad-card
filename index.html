@@ -40,6 +40,22 @@
     />
     <script type="module" crossorigin src="/assets/index-DQoGmFNX.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-BvwTt984.css">
+    <style>
+      .faq-list{display:grid;gap:10px;max-width:820px;margin:0 auto}
+      .faq-item{background:var(--bg-card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+      .faq-item summary{list-style:none;cursor:pointer;padding:16px 20px;font-weight:700;font-size:1.05rem;display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--text)}
+      .faq-item summary::-webkit-details-marker{display:none}
+      .faq-item summary:after{content:"";flex:none;width:10px;height:10px;border-left:2px solid var(--gold-mid);border-bottom:2px solid var(--gold-mid);transform:rotate(-45deg);transition:transform .2s ease;margin-top:-4px}
+      .faq-item[open] summary:after{transform:rotate(135deg);margin-top:4px}
+      .faq-item p{margin:0;padding:0 20px 18px;color:var(--muted)}
+      @media(min-width:760px){
+        #services .service-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+        #services .service-grid .lux-card{flex:0 0 calc((100% - 36px)/3)}
+        .steps-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+        .quote-grid-3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:var(--max)}
+      }
+      @media(min-width:760px) and (max-width:1099px){.steps-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main">דלג לתוכן</a>
@@ -179,7 +195,7 @@
       <section class="section" id="services" aria-labelledby="services-title">
         <div class="section-head">
           <p class="eyebrow">הקטלוג</p>
-          <h2 id="services-title">שלושה שירותים. משרד אחד שרץ.</h2>
+          <h2 id="services-title">מה אני עושה בשבילכם</h2>
           <p class="section-lead">
             בוחרים את מה שהעסק צריך עכשיו — בלי להעסיק עובד ובלי להחזיק משרד שלם על הכתפיים.
           </p>
@@ -226,6 +242,29 @@
               ניהול יומן, הצעות מחיר, מערכות CRM, קשרי לקוחות ותפעול כלי AI חכמים שחוסכים לך שעות כל שבוע — בלי שתצטרך ללמוד או להגדיר כלום לבד.
             </p>
           </article>
+                  <article class="lux-card">
+            <div class="lux-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="9" y="14" width="30" height="22" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M19 14v-3h10v3M9 23h30" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <h3>ניהול משרד ואדמיניסטרציה</h3>
+            <p>יומן, מיילים, הצעות מחיר והשוטף של המשרד, מסודרים כל יום בלי שתצטרכו לרדוף אחריהם.</p>
+          </article>
+
+          <article class="lux-card">
+            <div class="lux-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="9" y="13" width="30" height="22" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M9 20h30M15 29h7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <h3>מעקב ספקים ותשלומים</h3>
+            <p>יודעים מה שולם, מה פתוח ומה מחכה לתשלום, בלי לחפש בין מיילים והודעות.</p>
+          </article>
+
+          <article class="lux-card">
+            <div class="lux-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="9" y="11" width="30" height="20" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M21 17.5v7l6-3.5-6-3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M18 37h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <h3>תפעול קורסים דיגיטליים</h3>
+            <p>רישום משתתפים, תזכורות ומעקב, כדי שהקורס ירוץ ואתם תתמקדו בהעברת התוכן.</p>
+          </article>
+
+          <article class="lux-card">
+            <div class="lux-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="11" y="10" width="26" height="28" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M11 17h26M17 8v5M31 8v5M18 25l4 4 8-8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>מענה ותיאום</h3>
+            <p>מענה ללקוחות, תיאום פגישות וסגירת פינות, כדי שלא תהיו על הטלפון כל היום.</p>
+          </article>
         </div>
       </section>
 
@@ -263,7 +302,7 @@
           <p class="eyebrow">השילוב המנצח</p>
           <h2 id="approach-title"><span dir="ltr">AI</span> + אנושיות</h2>
           <p>
-            הבינה המלאכותית מביאה מהירות ודיוק. אדם אמיתי לוקח אחריות, שם לב לפרטים הקטנים, מקשיב, ודואג שלא תחזיק את העסק לבד.
+            אני מפעיל את ה-<bdi dir="ltr">AI</bdi> בשבילכם, כך שאתם לא צריכים ללמוד או להגדיר כלום. הבינה המלאכותית מביאה מהירות ודיוק, ואדם אמיתי לוקח אחריות, שם לב לפרטים הקטנים, מקשיב, ודואג שלא תחזיקו את העסק לבד.
           </p>
           <blockquote>
             ״הטכנולוגיה עושה את העבודה השחורה. האנושיות מחזיקה את העסק.״
@@ -276,7 +315,7 @@
           <p class="eyebrow">תהליך ברור</p>
           <h2 id="process-title">איך זה עובד?</h2>
         </div>
-        <ol class="steps">
+        <ol class="steps steps-4">
           <li>
             <span class="step-num">1</span>
             <div>
@@ -294,11 +333,51 @@
           <li>
             <span class="step-num">3</span>
             <div>
-              <h3>מעבירים אליי את השוטף</h3>
-              <p>המשרד רץ על אוטומט ואתה חוזר להתמקד בצמיחה.</p>
+              <h3>מתחילים עם בנק שעות חודשי</h3>
+              <p>מתאימים את בנק השעות למה שהעסק צריך עכשיו, ובחודש עמוס אפשר להגדיל אותו. אני לוקח את השוטף, ואתם חוזרים להתמקד בצמיחה.</p>
             </div>
           </li>
-        </ol>
+                  <li>
+            <span class="step-num">4</span>
+            <div>
+              <h3>דיווח ושקיפות</h3>
+              <p>אתם תמיד יודעים מה נעשה. אני מדווח לכם על מה שהושקע ועל מה שנעשה.</p>
+            </div>
+          </li>
+</ol>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="section-head">
+          <p class="eyebrow">שאלות ותשובות</p>
+          <h2 id="faq-title">שאלות נפוצות</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>למי זה מתאים?</summary>
+            <p>לבעלי עסקים קטנים ועצמאים שרוצים משרד מסודר, גבייה במעקב ויומן שרץ, בלי להעסיק עובד ובלי לשבת בעצמם על הניירת.</p>
+          </details>
+          <details class="faq-item" open>
+            <summary>צריך להגיע למשרד?</summary>
+            <p>לא. השירות מרחוק בכל הארץ. עובדים בוואטסאפ, במייל ובמערכות של העסק, מכל מקום.</p>
+          </details>
+          <details class="faq-item" open>
+            <summary>אתה מחליף את רואה החשבון?</summary>
+            <p>לא. אני לא מחליף את רואה החשבון. אני אוסף ומסדר את המסמכים, החשבוניות והגבייה, ומעביר לו חומר מסודר בסוף כל חודש.</p>
+          </details>
+          <details class="faq-item" open>
+            <summary>כמה זה עולה?</summary>
+            <p>עובדים בבנק שעות חודשי, שמתאימים למה שהעסק צריך עכשיו. בשיחת ההיכרות נבין יחד מה העומס ונתאים את הבנק.</p>
+          </details>
+          <details class="faq-item" open>
+            <summary>איך מתחילים?</summary>
+            <p>שולחים לי הודעה בוואטסאפ וקובעים שיחת היכרות קצרה של 15 דקות, בלי עלות. משם ממפים מה מעבירים ומתחילים לעבוד.</p>
+          </details>
+          <details class="faq-item" open>
+            <summary>מה עם פרטיות המסמכים?</summary>
+            <p>המסמכים והמידע של העסק שלכם נשארים חסויים ומשמשים רק לעבודה שלכם. כל שאלה בנושא אפשר לשאול אותי ישירות בשיחת ההיכרות.</p>
+          </details>
+        </div>
       </section>
 
       <section class="section" id="fit" aria-labelledby="fit-title">
